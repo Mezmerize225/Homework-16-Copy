@@ -1,0 +1,22 @@
+<!-- <div>
+    <ul>
+        @for (item of items; track item.id) {
+            <li>
+
+            </li>
+        }
+    </ul>
+</div> -->
+
+<div>
+    <h3>Product Name: {{ product().name }}</h3>
+
+    @if ( product().discountPrice ) {
+        <span>Old Price: {{ product().price | currency: 'USD' }}</span>
+        <p class="discount">New Price: {{ product().discountPrice | currency: 'USD'}}</p>
+
+    } @else {
+        <p>Product Price: {{ product().price | currency: 'USD' }}</p>
+    }
+    
+</div>
